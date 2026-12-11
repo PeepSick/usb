@@ -1,16 +1,19 @@
-> USB+ is now live: https://github.com/PeepSick/usbplus
+> **This repository is legacy.** It is the earlier USB (Universal Skill Bridge)
+> implementation, frozen at v1.0.5 for history. It receives no new features, fixes
+> or catalog updates.
 >
-> USB has evolved into USB+, a unified platform for discovering, verifying, and installing AI capabilities across runtimes.
+> **USB+ is the current product:** https://github.com/PeepSick/usbplus
 >
-> The new platform brings together the skill catalog, cross-runtime installation, and the Trust Layer — including usb secscan for skill contract verification and usb mcprobe for runtime observation of MCP servers.
+> USB+ v1.3.0 is live — a unified platform for discovering, verifying and installing
+> AI capabilities across runtimes, with the Repository Scanner, six agent bindings,
+> a verified Marketplace and the Trust Layer (`usb secscan`, `usb mcprobe`).
 >
-> Explore the live platform: https://usbplus.peepsicklabs.com/
+> - Platform: https://usbplus.peepsicklabs.com/
+> - Latest release: https://github.com/PeepSick/usbplus/releases/tag/v1.3.0
+> - CLI: `npm install -g @peepsick/usb-cli`
 >
-> Current version: v1.0.5
->
-> License: MIT
->
-> This repository represents the earlier USB implementation. For the latest documentation, CLI usage, catalog, API endpoints, and installation instructions, visit the official USB+ platform.
+> License: MIT — see `LICENSE`. The "USB" / "USB+" names are covered by
+> `TRADEMARK.md` in the USB+ repository.
 >
 > — PeepSick Labs
 
